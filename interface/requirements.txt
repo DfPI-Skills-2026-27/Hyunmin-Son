@@ -1,0 +1,12 @@
+# Gesture Sculpture (interface) — Python 3.13 에서 확인한 버전
+# 설치: python -m pip install -r requirements.txt
+# Blender 5.2 는 따로 설치 (blender_sculpture.py / build_map.py 는 Blender 안의 Python 으로 실행)
+# Ollama (motion_agent.py, 모델 qwen3.5:4b) 는 선택 사항 — 없어도 앱은 켜짐
+streamlit==1.67.0
+opencv-python==5.0.0.93
+numpy==2.5.4
+pillow==12.3.0
+ultralytics==8.4.183
+mediapipe==1.2.3
+sounddevice==0.5.6
+imageio-ffmpeg==0.6.0
